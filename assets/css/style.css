@@ -2809,15 +2809,19 @@ font-weight: 700;
 
 .number{
 	left: 0;
-	top: 26%;
+	top: 18%;
 }
 
-.pic-logo{hero-text-img
+.pic-logo{
 	width: 100px;
 }
 
 .site-img{
 	width: 100px;
+}
+
+.img-fluid.woman-img{
+	height: 450px;
 }
 
 
