@@ -552,7 +552,7 @@ border: 1px solid #525fe1!important;
 .hero-text-img img{display:none;}
 }
 @media only screen and (max-width:480px) { 
-.hero-text-img img{display:block;width:80%;}
+.hero-text-img img{display:block;width:100%;}
 }
 /*HOME TWO BANNER CSS*/
 .hero-text2{position:relative;}
