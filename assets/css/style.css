@@ -2769,12 +2769,15 @@ font-weight: 700;
 * ----------------------------------------------------------------------------------------
 */
 .section-top {
-	padding-top:150px;
+	/*padding-top:150px;*/
+	max-width: 100%;
+	height: 300px;
 	position: relative;
-	background: url(../img/bg/section-top.jpg);
+	background: url(../img/bg/LagosHoms.jpg);
 	background-size: cover;
 	background-position: center;
-	padding-bottom: 90px;
+	background-repeat: no-repeat;
+	/*padding-bottom: 90px;*/
 }
 
 .section-top-title {
