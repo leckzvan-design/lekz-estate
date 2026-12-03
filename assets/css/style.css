@@ -290,6 +290,7 @@ margin-top: 0px;
 }
 #main-menu ul{
 	list-style-type: none;
+	display: flex;
 }
 
 #main-menu ul li {
